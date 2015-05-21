@@ -1,6 +1,6 @@
 ## レスポンシブなトップページを作成する
 
-```html
+```html:index.html
 <!DOCTYPE html>
 <html>
 <head>
